@@ -32,6 +32,7 @@ performance evaluation through practical demonstrations.
 **Technologies:** Python, TensorFlow, Keras, Streamlit
 
 [View GitHub Repository](https://github.com/JohnBernardConteh/deep-learning-interactive-lab) |
+
 [Launch Interactive Application](https://jbc-deep-learning-interactive-lab.streamlit.app/)
 
 ---
@@ -43,9 +44,11 @@ data preprocessing, feature engineering and model evaluation.
 
 **Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib and Seaborn.
 
-**GitHub Repository:** [View Project](https://github.com/JohnBernardConteh/applied-machine-learning-lab) |
+[View GitHub Repository](https://github.com/JohnBernardConteh/applied-machine-learning-lab) |
+
 [Launch Interactive Application](https://applied-machine-learning-lab.streamlit.app/)
 
+---
 ### 4. Melanoma Survival Analytics
 
 An interactive data analytics application investigating melanoma
@@ -55,6 +58,7 @@ through statistical modelling, survival analysis and data visualisation.
 **Technologies:** R, Python, Survival Analysis, Data Visualisation, Streamlit
 
 [View GitHub Repository](https://github.com/JohnBernardConteh/melanoma-survival-analytics) |
+
 [Launch Interactive Application](https://melanoma-survival-analytics.streamlit.app/)
 
 ---
@@ -67,6 +71,7 @@ the application of predictive analytics in healthcare.
 **Technologies:** Python, Machine Learning, Scikit-learn, Pandas, Streamlit
 
 [View GitHub Repository](https://github.com/JohnBernardConteh/diabetes_prediction_app) |
+
 [Launch Interactive Application](https://patient-diabetes-prediction-app.streamlit.app/)
 
 ---
@@ -79,6 +84,7 @@ across England through statistical analysis and data visualisation.
 **Technologies:** Python, Pandas, Data Analytics, Data Visualisation, Streamlit
 
 [View GitHub Repository](https://github.com/JohnBernardConteh/england-income-explorer) |
+
 [Launch Interactive Application](https://england-income-explorer.streamlit.app/)
 
 ---
@@ -91,6 +97,7 @@ a user-friendly digital interface.
 **Technologies:** Python, Streamlit
 
 [View GitHub Repository](https://github.com/JohnBernardConteh/Bible) |
+
 [Launch Interactive Application](https://jbc-bible-app.streamlit.app/)
 
 ---
@@ -103,6 +110,7 @@ from uploaded QR code images.
 **Technologies:** Python, Image Processing, QR Code Processing, Streamlit
 
 [View GitHub Repository](https://github.com/JohnBernardConteh/qr-code-generator-decoder) |
+
 [Launch Interactive Application](https://jbc-qr-code-generator-decoder.streamlit.app/)
 
 ---
@@ -115,6 +123,7 @@ in data retrieval, filtering, aggregation, joins and analysis.
 **Technologies:** Python, SQL, Database Management, Streamlit
 
 [View GitHub Repository](https://github.com/JohnBernardConteh/sql-playground) |
+
 [Launch Interactive Application](https://jbc-sql-playground.streamlit.app/)
 
 ---
@@ -127,6 +136,7 @@ CRUD operations and practical application development.
 **Technologies:** Python, CRUD Operations, Streamlit
 
 [View GitHub Repository](https://github.com/JohnBernardConteh/streamlit_todo__crud_app) |
+
 [Launch Interactive Application](https://jbc-todo-app.streamlit.app/)
 
 ---
@@ -139,6 +149,7 @@ unstructured text using pattern recognition and text processing.
 **Technologies:** Python, Regular Expressions (Regex), Text Processing, Streamlit
 
 [View GitHub Repository](https://github.com/JohnBernardConteh/contact-extractor) |
+
 [Launch Interactive Application](https://jbc-contact-extractor-app.streamlit.app/)
 
 ---

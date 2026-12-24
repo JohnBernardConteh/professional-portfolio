@@ -23,7 +23,20 @@ probability calibration and explainability.
 [Launch Streamlit Application](https://jbc-credit-risk-framework.streamlit.app/)
 
 ---
-### 2. Deep Learning Interactive Lab
+### 2. Data Mining and Analytics
+
+An interactive machine learning project that explores income
+prediction, population segmentation, market basket analysis
+and sentiment classification using real-world datasets.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, MLxtend, Plotly, Streamlit
+
+[View GitHub Repository](https://github.com/JohnBernardConteh/data-mining-and-analytics)
+
+[Launch Streamlit Application](https://data-mining-and-analytics.streamlit.app/)
+
+---
+### 3. Deep Learning Interactive Lab
 
 An interactive learning platform for exploring deep learning
 concepts, neural network architectures, model training and
@@ -36,7 +49,7 @@ performance evaluation through practical demonstrations.
 [Launch Interactive Application](https://jbc-deep-learning-interactive-lab.streamlit.app/)
 
 ---
-### 3. Applied Machine Learning Lab
+### 4. Applied Machine Learning Lab
 
 A collection of practical machine learning projects exploring
 classification, regression, clustering, dimensionality reduction,
@@ -49,7 +62,7 @@ data preprocessing, feature engineering and model evaluation.
 [Launch Interactive Application](https://applied-machine-learning-lab.streamlit.app/)
 
 ---
-### 4. Melanoma Survival Analytics
+### 5. Melanoma Survival Analytics
 
 An interactive data analytics application investigating melanoma
 patient survival and factors associated with survival outcomes
@@ -62,7 +75,7 @@ through statistical modelling, survival analysis and data visualisation.
 [Launch Interactive Application](https://melanoma-survival-analytics.streamlit.app/)
 
 ---
-### 5. Diabetes Prediction Application
+### 6. Diabetes Prediction Application
 
 An interactive machine learning application that predicts
 diabetes risk based on health-related indicators, demonstrating
@@ -75,7 +88,7 @@ the application of predictive analytics in healthcare.
 [Launch Interactive Application](https://patient-diabetes-prediction-app.streamlit.app/)
 
 ---
-### 6. England Income Explorer
+### 7. England Income Explorer
 
 An interactive data analytics application exploring income
 distribution, regional disparities and socioeconomic trends
@@ -88,7 +101,7 @@ across England through statistical analysis and data visualisation.
 [Launch Interactive Application](https://england-income-explorer.streamlit.app/)
 
 ---
-### 7. Bible Interactive Application
+### 8. Bible Interactive Application
 
 An interactive application designed to make Bible reading,
 scripture exploration and study more accessible through
@@ -101,7 +114,7 @@ a user-friendly digital interface.
 [Launch Interactive Application](https://jbc-bible-app.streamlit.app/)
 
 ---
-### 8. QR Code Generator and Decoder
+### 9. QR Code Generator and Decoder
 
 An interactive application that allows users to generate
 custom QR codes from text and URLs, and decode information
@@ -114,7 +127,7 @@ from uploaded QR code images.
 [Launch Interactive Application](https://jbc-qr-code-generator-decoder.streamlit.app/)
 
 ---
-### 9. SQL Interactive Playground
+### 10. SQL Interactive Playground
 
 An interactive learning application for practising SQL queries,
 exploring relational databases and developing practical skills
@@ -127,7 +140,7 @@ in data retrieval, filtering, aggregation, joins and analysis.
 [Launch Interactive Application](https://jbc-sql-playground.streamlit.app/)
 
 ---
-### 10. To-Do List and Task Management Application
+### 11. To-Do List and Task Management Application
 
 An interactive task management application that allows users
 to create, view, update and delete tasks, demonstrating
@@ -140,7 +153,7 @@ CRUD operations and practical application development.
 [Launch Interactive Application](https://jbc-todo-app.streamlit.app/)
 
 ---
-### 11. Contact Information Extractor
+### 12. Contact Information Extractor
 
 An interactive application that automatically extracts contact
 information, such as email addresses and phone numbers, from
